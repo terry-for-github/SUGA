@@ -1,0 +1,13 @@
+{
+  "objects": [
+    {"id":"m","label":"moon","bbox":[0.585,0.068,0.785,0.305]},
+    {"id":"f","label":"fox","bbox":[0.26,0.31,0.63,0.55]},
+    {"id":"c","label":"cup","bbox":[0.185,0.414,0.815,0.8]},
+    {"id":"t","label":"table","bbox":[0,0.66,1,1]}
+  ],
+  "relations": [
+    {"subject":"m","predicate":"above","object":"f"},
+    {"subject":"f","predicate":"inside","object":"c"},
+    {"subject":"c","predicate":"on","object":"t"}
+  ]
+}

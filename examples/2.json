@@ -1,0 +1,31 @@
+{
+  "objects": [
+    {
+      "id": "a",
+      "label": "blue ceramic pitcher",
+      "bbox": [
+        0.17,
+        0.36,
+        0.44,
+        0.71
+      ]
+    },
+    {
+      "id": "b",
+      "label": "orange",
+      "bbox": [
+        0.45,
+        0.51,
+        0.69,
+        0.74
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "subject": "a",
+      "predicate": "left of",
+      "object": "b"
+    }
+  ]
+}
